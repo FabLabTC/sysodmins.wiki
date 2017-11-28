@@ -21,3 +21,17 @@
 * python-pip
 * openvpn
 * aptitude
+
+Добавить привилегии гостевым пользователям:
+
+1) Сеть, через GUI Network manager: https://askubuntu.com/questions/894750/allow-a-guest-session-wifi-access-with-no-users-logged-in
+
+2) Съемные носители
+
+New user: `useradd -G plugdev fablab`
+
+`sudo usermod -a -G groupName userName`
+
+Либо создать пользователя `fablab-user` без пароля и добавить все эти привилегии ему
+
+
