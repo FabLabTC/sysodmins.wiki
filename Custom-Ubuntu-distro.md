@@ -32,6 +32,10 @@ New user: `useradd -G plugdev fablab`
 
 `sudo usermod -a -G groupName userName`
 
+`sudo usermod -a -G plugdev fablab`
+
+`sudo usermod -a -G netdev fablab`
+
 Либо создать пользователя `fablab-user` без пароля и добавить все эти привилегии ему
 
 Полная инфа по привилегиям: https://wiki.ubuntu.com/Security/Privileges
