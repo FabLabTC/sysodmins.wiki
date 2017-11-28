@@ -34,4 +34,4 @@ New user: `useradd -G plugdev fablab`
 
 Либо создать пользователя `fablab-user` без пароля и добавить все эти привилегии ему
 
-
+Полная инфа по привилегиям: https://wiki.ubuntu.com/Security/Privileges
