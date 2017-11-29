@@ -5,3 +5,5 @@ Welcome to the sysodmins wiki!
 [Mi Router Pro](mi-router-pro)
 
 [Дистрибутив Ubuntu специально для FabLab](Custom-Ubuntu-distro)
+
+[Демонстрация для компьютерного класса через удаленный доступ к рабочему столу](Remote-desktop)
