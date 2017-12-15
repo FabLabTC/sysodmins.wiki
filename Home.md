@@ -7,3 +7,5 @@ Welcome to the sysodmins wiki!
 [Дистрибутив Ubuntu специально для FabLab](Custom-Ubuntu-distro)
 
 [Демонстрация для компьютерного класса через удаленный доступ к рабочему столу](Remote-desktop)
+
+[Централизованное управление группой машин](multi-host-management)
