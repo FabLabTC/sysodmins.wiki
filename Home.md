@@ -9,3 +9,5 @@ Welcome to the sysodmins wiki!
 [Демонстрация для компьютерного класса через удаленный доступ к рабочему столу](Remote-desktop)
 
 [Централизованное управление группой машин](multi-host-management)
+
+[Opencart](opencart)
