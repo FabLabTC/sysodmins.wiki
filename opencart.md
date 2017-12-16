@@ -1,3 +1,5 @@
+## Fatal error: Call to undefined function DB\mysql_error()
+
 После некоторого времени вылезла ошибка:
 
 ```
@@ -6,3 +8,6 @@ Fatal error: Call to undefined function DB\mysql_error() in /var/www/html/system
 ```
 
 Скорее всего это происходит из-за zombie-контейнера mysql. лечится перезапуском docker-engine и проекта через dcoker-compose
+
+
+## ERR_TOO_MANY_REDIRECTS
