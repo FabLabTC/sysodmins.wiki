@@ -11,3 +11,5 @@ Fatal error: Call to undefined function DB\mysql_error() in /var/www/html/system
 
 
 ## ERR_TOO_MANY_REDIRECTS
+
+Выключить в cloudflare кеширующий прокси
