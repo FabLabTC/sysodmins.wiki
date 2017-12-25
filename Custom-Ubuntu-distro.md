@@ -21,6 +21,8 @@
 * python-pip
 * openvpn
 * aptitude
+* linphone
+* openconnect
 
 Добавить привилегии гостевым пользователям:
 
