@@ -7,21 +7,21 @@
 * OpenSCAD
 * QCAD
 * GIMP
-* Atom
+* [Atom](https://launchpad.net/~webupd8team/+archive/ubuntu/atom)
 * VLC
 * Opera
 * Chrome
 * Tor Browser
 * Telegram
-* Docker
-* Docker-compose
+* [Docker]
+* [Docker-compose]
 * nmap
 * cpanminus
 * build-essential
 * python-pip
 * openvpn
 * aptitude
-* linphone
+* [linphone](https://launchpad.net/~linphone/+archive/ubuntu/release)
 * openconnect
 
 Добавить привилегии гостевым пользователям:
