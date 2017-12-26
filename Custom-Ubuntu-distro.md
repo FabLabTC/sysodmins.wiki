@@ -13,8 +13,8 @@
 * Chrome
 * Tor Browser
 * Telegram
-* [Docker]
-* [Docker-compose]
+* [Docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+* [Docker-compose](https://github.com/docker/compose/releases)
 * nmap
 * cpanminus
 * build-essential
