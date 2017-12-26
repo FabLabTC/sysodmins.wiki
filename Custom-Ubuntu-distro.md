@@ -23,6 +23,7 @@
 * aptitude
 * [linphone](https://launchpad.net/~linphone/+archive/ubuntu/release)
 * openconnect
+* [davfs2](https://yandex.ru/support/disk/webdav/webdav-linux.html)
 
 Добавить привилегии гостевым пользователям:
 
