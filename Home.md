@@ -11,3 +11,5 @@ Welcome to the sysodmins wiki!
 [Централизованное управление группой машин](multi-host-management)
 
 [Opencart](opencart)
+
+[PPAs](ubuntu-ppas)
