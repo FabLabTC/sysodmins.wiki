@@ -13,3 +13,5 @@ Welcome to the sysodmins wiki!
 [Opencart](opencart)
 
 [PPAs](ubuntu-ppas)
+
+[ESP8266](ESP8266)
