@@ -10,7 +10,7 @@
 * [Atom](https://launchpad.net/~webupd8team/+archive/ubuntu/atom)
 * VLC
 * Opera
-* Arduino IDE
+* Arduino IDE + [esp8266 библиотеки](https://github.com/esp8266/Arduino)
 * Chrome
 * Tor Browser
 * Telegram
