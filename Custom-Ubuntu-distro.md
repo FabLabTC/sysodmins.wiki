@@ -10,6 +10,7 @@
 * [Atom](https://launchpad.net/~webupd8team/+archive/ubuntu/atom)
 * VLC
 * Opera
+* Arduino IDE
 * Chrome
 * Tor Browser
 * Telegram
