@@ -26,6 +26,7 @@
 * openconnect
 * [davfs2](https://yandex.ru/support/disk/webdav/webdav-linux.html)
 * jre (openjdk)
+* (VirtualBox)[Virtualbox]
 
 Добавить привилегии гостевым пользователям:
 
