@@ -15,3 +15,5 @@ Welcome to the sysodmins wiki!
 [PPAs](ubuntu-ppas)
 
 [ESP8266](ESP8266)
+
+[Мы рекомендуем](recommendations)
