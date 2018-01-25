@@ -29,6 +29,12 @@
 * [VirtualBox](Virtualbox)
 * [Platform.io IDE](http://platformio.org/platformio-ide)
 
+Also:
+
+Some of disk [usage indicators](https://www.linuxslaves.com/2016/11/disks-indicator-applets-ubuntu-linux.html) - uDisks/SpaceView/Diskman
+
+* Disk usage indicator 
+
 Добавить привилегии гостевым пользователям:
 
 1) Сеть, через GUI Network manager: https://askubuntu.com/questions/894750/allow-a-guest-session-wifi-access-with-no-users-logged-in
