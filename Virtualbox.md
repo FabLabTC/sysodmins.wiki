@@ -10,3 +10,11 @@ sudo apt-get install virtualbox-5.2
 ```
 
 taken from [here](https://www.virtualbox.org/wiki/Linux_Downloads)
+
+
+to run usb cnc machines you need to add user to groups
+
+```
+sudo adduser pavel vboxusers
+sudo adduser pavel dialout
+```
