@@ -7,3 +7,5 @@
 Блокнот - sublime text 3
 
 Скриншоты - greenshot
+
+Рипперы дисков - InfraRecorder и ImgBurn
