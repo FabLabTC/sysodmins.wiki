@@ -5,3 +5,5 @@
 Архиваторы - 7zip
 
 Блокнот - sublime text 3
+
+Скриншоты - greenshot
