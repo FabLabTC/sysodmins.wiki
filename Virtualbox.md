@@ -28,5 +28,8 @@ http://www.ibik.ru/ru/
 
 http://miniframe.com/#download
 
+https://www.dicolab.com/products_teamplayer.html
 
+https://www.ncomputing.com/products/vSpace/vSpace%20PRO
 
+https://superuser.com/questions/214074/is-it-possible-to-run-two-windows-sessions-from-the-same-computer-at-the-same-ti
