@@ -18,3 +18,15 @@ to run usb cnc machines you need to add user to groups
 sudo adduser pavel vboxusers
 sudo adduser pavel dialout
 ```
+
+to share virtual machine between different users
+
+
+## multiseat for Windows
+
+http://www.ibik.ru/ru/
+
+http://miniframe.com/#download
+
+
+
