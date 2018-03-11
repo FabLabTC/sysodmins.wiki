@@ -28,6 +28,7 @@
 * jre (openjdk)
 * [VirtualBox](Virtualbox)
 * [Platform.io IDE](http://platformio.org/platformio-ide)
+* [pdfsam](https://pdfsam.org/)
 
 Also:
 
