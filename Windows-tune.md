@@ -16,6 +16,3 @@ We are using Windows 7 Ultimate SP1
 netsh interface set interface "Подключение по локальной сети" disabled
 netsh interface set interface "Подключение по локальной сети" enabled
 ```
-
-
-7) 
