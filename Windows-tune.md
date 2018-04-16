@@ -16,3 +16,7 @@ We are using Windows 7 Ultimate SP1
 netsh interface set interface "Подключение по локальной сети" disabled
 netsh interface set interface "Подключение по локальной сети" enabled
 ```
+
+7) На хост машине должно быть настроено автоподнятие сети 
+
+https://askubuntu.com/questions/16376/connect-to-network-before-user-login
