@@ -29,6 +29,7 @@
 * [VirtualBox](Virtualbox)
 * [Platform.io IDE](http://platformio.org/platformio-ide)
 * [pdfsam](https://pdfsam.org/)
+* [Cura](https://launchpad.net/~thopiekar/+archive/ubuntu/cura)
 
 Also:
 
