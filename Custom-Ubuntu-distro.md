@@ -7,7 +7,7 @@
 * OpenSCAD
 * QCAD
 * GIMP
-* [Atom](https://launchpad.net/~webupd8team/+archive/ubuntu/atom)
+* [Atom](https://flight-manual.atom.io/getting-started/sections/installing-atom/#platform-linux)
 * VLC
 * Opera
 * Arduino IDE + [esp8266 библиотеки](https://github.com/esp8266/Arduino)
