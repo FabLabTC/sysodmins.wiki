@@ -32,6 +32,7 @@
 * [Cura](https://launchpad.net/~thopiekar/+archive/ubuntu/cura)
 * [neofetch](https://github.com/dylanaraps/neofetch)
 * screen
+* [WireShark](https://launchpad.net/~wireshark-dev/+archive/ubuntu/stable)
 
 Also:
 
