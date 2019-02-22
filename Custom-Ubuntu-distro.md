@@ -33,6 +33,7 @@
 * [neofetch](https://github.com/dylanaraps/neofetch)
 * screen
 * [WireShark](https://launchpad.net/~wireshark-dev/+archive/ubuntu/stable)
+* [pastebinit](https://help.ubuntu.com/community/Pastebinit) 
 
 Also:
 
