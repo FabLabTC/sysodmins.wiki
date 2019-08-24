@@ -2,6 +2,8 @@
 
 Монтирование iso - wincdemu
 
+Запись iso - rufus
+
 Архиваторы - 7zip
 
 Блокнот - sublime text 3
