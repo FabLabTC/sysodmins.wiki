@@ -2,6 +2,8 @@
 
 Монтирование iso - wincdemu
 
+Бэкап системы - AOMEI Backupper
+
 Запись iso - rufus
 
 Архиваторы - 7zip
