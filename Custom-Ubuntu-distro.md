@@ -35,6 +35,8 @@
 * screen
 * [WireShark](https://launchpad.net/~wireshark-dev/+archive/ubuntu/stable)
 * [pastebinit](https://help.ubuntu.com/community/Pastebinit) 
+* kazam (для записи экрана)
+* shutter (для скриншотов и быстрой выкладки)
 
 Also:
 
