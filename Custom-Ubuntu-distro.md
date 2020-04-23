@@ -38,6 +38,7 @@
 * kazam (для записи экрана)
 * shutter (для скриншотов и быстрой выкладки)
 * [SafeEyes](https://github.com/slgobinath/SafeEyes)
+* Handbrake видео конвертер
 
 Also:
 
